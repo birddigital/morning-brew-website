@@ -1,0 +1,35 @@
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Optional npm cache directory
+.node_releaselib/
+
+# Build output
+dist/
+build/
+
+# Temporary Files
+*.tmp
+*.temp
+.env
+.env.local

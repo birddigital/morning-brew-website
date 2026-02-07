@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Morning Brew - Seattle's best coffee shop for remote workers. Ultra-fast WiFi, ample power outlets, specialty coffee.">
+    <meta name="keywords" content="coffee shop Seattle, remote work, WiFi coffee, freelance workspace">
+    <title>Morning Brew | Seattle's Coffee Shop for Remote Workers</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Framer Motion -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/framer-motion@10.16.4/dist/framer-motion.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M2 21V19H20V21H2ZM20 8V5H3V8H20ZM20 3C20.5304 3 21.0391 3.21071 21.4142 3.58579C21.7893 3.96086 22 4.46957 22 5V19C22 19.5304 21.7893 20.0391 21.4142 20.4142C21.0391 20.7893 20.5304 21 20 21H4C3.46957 21 2.96086 20.7893 2.58579 20.4142C2.21071 20.0391 2 19.5304 2 19V5C2 4.46957 2.21071 3.96086 2.58579 3.58579C2.96086 3.21071 3.46957 3 4 3H20Z"/>
+                </svg>
+                <span class="brand-text">Morning Brew</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#seating" class="nav-link">Seating</a></li>
+                <li><a href="#hours" class="nav-link">Hours</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Reserve Table</a></li>
+            </ul>
+            <button class="mobile-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Seattle's Best Coffee Shop for Remote Work</h1>
+                <p class="hero-subtitle">Ultra-fast WiFi, ample power outlets, and award-winning specialty coffee. Your productive workspace awaits.</p>
+                <div class="hero-cta-group">
+                    <a href="#contact" class="btn btn-primary">Reserve Your Table</a>
+                    <a href="#menu" class="btn btn-secondary">View Menu</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-badge">
+                    <svg class="wifi-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 3C7.95753 3 4.11833 4.14418 1.33936 6.23754L3.06982 7.96799C5.31621 6.2555 8.06982 5.25 11 5.25C13.9302 5.25 16.6838 6.2555 18.9302 7.96799L20.6606 6.23754C17.8817 4.14418 14.0425 3 10 3L12 3ZM12 8C9.26321 8 6.71607 8.90492 4.95703 10.418L6.6875 12.1484C7.96375 11.0896 9.45893 10.25 11 10.25C12.5411 10.25 14.0362 11.0896 15.3125 12.1484L17.043 10.418C15.2839 8.90492 12.7368 8 10 8H12ZM12 13C10.6448 13 9.39879 13.5312 8.46875 14.4219L11 17L13.5312 14.4219C12.6012 13.5312 11.3552 13 10 13H12ZM12 16C11.4477 16 11 16.4477 11 17C11 17.5523 11.4477 18 12 18C12.5523 18 13 17.5523 13 17C13 16.4477 12.5523 16 12 16Z"/>
+                    </svg>
+                    <span>Gigabit WiFi</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="about">
+        <div class="container">
+            <h2 class="section-title">Why Remote Workers Choose Morning Brew</h2>
+            <div class="features-grid">
+                <div class="feature-card card-animate" data-delay="0">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z"/>
+                        </svg>
+                    </div>
+                    <h3>Prime Location</h3>
+                    <p>Centrally located in Seattle with easy access from Capitol Hill, South Lake Union, and Downtown.</p>
+                </div>
+                <div class="feature-card card-animate" data-delay="200">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M7 2V13H10V22L17 10H14L17 2H7Z"/>
+                        </svg>
+                    </div>
+                    <h3>Power at Every Seat</h3>
+                    <p>Never worry about your battery dying. Every table has access to multiple power outlets.</p>
+                </div>
+                <div class="feature-card card-animate" data-delay="400">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M3 9V7C3 6.44772 3.44772 6 4 6H20C20.5523 6 21 6.44772 21 7V9H3ZM3 11V13C3 13.5523 3.44772 14 4 14H20C20.5523 14 21 13.5523 21 13V11H3ZM3 15V17C3 17.5523 3.44772 18 4 18H20C20.5523 18 21 17.5523 21 17V15H3ZM5 19C5 19.5523 5.44772 20 6 20H18C18.5523 20 19 19.5523 19 19V18H5V19Z"/>
+                        </svg>
+                    </div>
+                    <h3>Quiet Focus Zones</h3>
+                    <p>Designated silent areas for deep work. Phone calls welcome in our community lounge.</p>
+                </div>
+                <div class="feature-card card-animate" data-delay="600">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.5 4H19C20.1046 4 21 4.89543 21 6V17C21 18.1046 20.1046 19 19 19H18.5V22L15.5 19H5C3.89543 19 3 18.1046 3 17V6C3 4.89543 3.89543 4 5 4H18.5ZM18.5 6H5V17H15.5L17.5 19V17H18.5V6ZM12 9C13.1046 9 14 9.89543 14 11C14 12.1046 13.1046 13 12 13C10.8954 13 10 12.1046 10 11C10 9.89543 10.8954 9 12 9Z"/>
+                        </svg>
+                    </div>
+                    <h3>Community Events</h3>
+                    <p>Weekly networking meetups, skill-sharing sessions, and happy hours for remote professionals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <h2 class="section-title">Specialty Coffee Menu</h2>
+            <div class="menu-grid">
+                <div class="menu-category">
+                    <h3>Espresso Drinks</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>House Latte</h4>
+                                <span class="price">$5.50</span>
+                            </div>
+                            <p>Double shot espresso with steamed local oat milk</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Cappuccino</h4>
+                                <span class="price">$5.00</span>
+                            </div>
+                            <p>Espresso with equal parts steamed and foamed milk</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Cortado</h4>
+                                <span class="price">$4.75</span>
+                            </div>
+                            <p>Espresso cut with warm milk in 1:1 ratio</p>
+                        </div>
+                        <div class="menu-item featured">
+                            <div class="item-header">
+                                <h4>Midnight Oil</h4>
+                                <span class="price">$6.50</span>
+                            </div>
+                            <p>Triple shot espresso with dark chocolate, cold brew foam</p>
+                            <span class="badge">Staff Pick</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3>Pour Over & Cold Brew</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>V60 Pour Over</h4>
+                                <span class="price">$5.00</span>
+                            </div>
+                            <p>Single origin, rotating selection – ask your barista</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Nitro Cold Brew</h4>
+                                <span class="price">$5.50</span>
+                            </div>
+                            <p>24-hour steep, infused with nitrogen for creamy texture</p>
+                        </div>
+                        <div class="menu-item featured">
+                            <div class="item-header">
+                                <h4>Remote Worker Special</h4>
+                                <span class="price">$8.00</span>
+                            </div>
+                            <p>Large cold brew with free refills all day</p>
+                            <span class="badge">Best Value</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seating Map Section -->
+    <section class="seating-section" id="seating">
+        <div class="container">
+            <h2 class="section-title">Seating Map with Power Outlets</h2>
+            <p class="section-subtitle">Every seat has access to power. Green dots show outlet locations.</p>
+            <div class="seating-map">
+                <div class="map-legend">
+                    <div class="legend-item">
+                        <div class="legend-dot outlet"></div>
+                        <span>Power Outlet</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-dot seat"></div>
+                        <span>Available Seat</span>
+                    </div>
+                </div>
+                <div class="floor-plan">
+                    <div class="seating-zone quiet-zone">
+                        <h4>Quiet Focus Zone</h4>
+                        <div class="seating-row">
+                            <div class="seat" data-outlet="true">1</div>
+                            <div class="seat" data-outlet="true">2</div>
+                            <div class="seat" data-outlet="true">3</div>
+                            <div class="seat" data-outlet="true">4</div>
+                        </div>
+                        <div class="outlet-row">
+                            <div class="outlet"></div>
+                            <div class="outlet"></div>
+                            <div class="outlet"></div>
+                            <div class="outlet"></div>
+                        </div>
+                        <div class="seating-row">
+                            <div class="seat" data-outlet="true">5</div>
+                            <div class="seat" data-outlet="true">6</div>
+                            <div class="seat" data-outlet="true">7</div>
+                            <div class="seat" data-outlet="true">8</div>
+                        </div>
+                    </div>
+                    <div class="seating-zone community-zone">
+                        <h4>Community Zone</h4>
+                        <div class="seating-row">
+                            <div class="seat" data-outlet="true">9</div>
+                            <div class="seat" data-outlet="true">10</div>
+                            <div class="seat" data-outlet="true">11</div>
+                            <div class="seat" data-outlet="true">12</div>
+                        </div>
+                        <div class="outlet-row">
+                            <div class="outlet"></div>
+                            <div class="outlet"></div>
+                            <div class="outlet"></div>
+                            <div class="outlet"></div>
+                        </div>
+                        <div class="seating-row">
+                            <div class="seat" data-outlet="true">13</div>
+                            <div class="seat" data-outlet="true">14</div>
+                            <div class="seat" data-outlet="true">15</div>
+                            <div class="seat" data-outlet="true">16</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours Section -->
+    <section class="hours-section" id="hours">
+        <div class="container">
+            <h2 class="section-title">Work-Friendly Hours</h2>
+            <div class="hours-card">
+                <div class="hours-row">
+                    <span class="day">Monday - Friday</span>
+                    <span class="time">6:00 AM - 9:00 PM</span>
+                </div>
+                <div class="hours-row">
+                    <span class="day">Saturday</span>
+                    <span class="time">7:00 AM - 8:00 PM</span>
+                </div>
+                <div class="hours-row">
+                    <span class="day">Sunday</span>
+                    <span class="time">7:00 AM - 6:00 PM</span>
+                </div>
+                <div class="hours-note">
+                    <p>☕ Peak hours: 7-9 AM | Best for focused work: 9 AM - 4 PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Reserve Your Table</h2>
+            <p class="section-subtitle">Guarantee your prime spot for the workday</p>
+            <form class="reservation-form" id="reservationForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Time</label>
+                        <select id="time" name="time" required>
+                            <option value="">Select time</option>
+                            <option value="7:00">7:00 AM</option>
+                            <option value="8:00">8:00 AM</option>
+                            <option value="9:00">9:00 AM</option>
+                            <option value="10:00">10:00 AM</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="12:00">12:00 PM</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="guests">Number of Guests</label>
+                    <select id="guests" name="guests" required>
+                        <option value="1">1 Person</option>
+                        <option value="2">2 People</option>
+                        <option value="3">3 People</option>
+                        <option value="4">4+ People</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="zone">Preferred Zone</label>
+                    <select id="zone" name="zone" required>
+                        <option value="quiet">Quiet Focus Zone</option>
+                        <option value="community">Community Zone</option>
+                        <option value="any">No Preference</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Special Requests</label>
+                    <textarea id="message" name="message" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">Request Reservation</button>
+            </form>
+            <div class="contact-info">
+                <div class="info-item">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z"/>
+                    </svg>
+                    <span>1234 Pike Street, Seattle, WA 98101</span>
+                </div>
+                <div class="info-item">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M6.62 10.79C8.06 13.62 10.38 15.94 13.21 17.38L15.41 15.18C15.69 14.9 16.08 14.82 16.43 14.93C17.55 15.3 18.75 15.5 20 15.5C20.55 15.5 21 15.95 21 16.5V20C21 20.55 20.55 21 20 21C10.61 21 3 13.39 3 4C3 3.45 3.45 3 4 3H7.5C8.05 3 8.5 3.45 8.5 4C8.5 5.25 8.7 6.45 9.07 7.57C9.18 7.92 9.1 8.31 8.82 8.59L6.62 10.79Z"/>
+                    </svg>
+                    <span>(206) 555-0123</span>
+                </div>
+                <div class="info-item">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z"/>
+                    </svg>
+                    <span>hello@morningbrewseattle.com</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Morning Brew</h3>
+                    <p>Seattle's coffee shop for remote workers</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#seating">Seating</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Morning Brew. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M7.8 2H16.2C19.4 2 22 4.6 22 7.8V16.2C22 19.4 19.4 22 16.2 22H7.8C4.6 22 2 19.4 2 16.2V7.8C2 4.6 4.6 2 7.8 2ZM7.6 4C5.6 4 4 5.6 4 7.6V16.4C4 18.4 5.6 20 7.6 20H16.4C18.4 20 20 18.4 20 16.4V7.6C20 5.6 18.4 4 16.4 4H7.6ZM12 7C14.76 7 17 9.24 17 12C17 14.76 14.76 17 12 17C9.24 17 7 14.76 7 12C7 9.24 9.24 7 12 7ZM12 9C10.34 9 9 10.34 9 12C9 13.66 10.34 15 12 15C13.66 15 15 13.66 15 12C15 10.34 13.66 9 12 9ZM17.25 5.5C17.94 5.5 18.5 6.06 18.5 6.75C18.5 7.44 17.94 8 17.25 8C16.56 8 16 7.44 16 6.75C16 6.06 16.56 5.5 17.25 5.5Z"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.244 2.25H21.552L14.325 10.51L22.827 21.75H16.17L10.956 14.933L4.99001 21.75H1.68001L9.41001 12.915L1.25401 2.25H8.08001L12.793 8.481L18.244 2.25ZM17.083 19.77H18.916L7.08401 4.126H5.11701L17.083 19.77Z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
